@@ -6,10 +6,14 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "node init && tsc -p tsconfig.json",
     "clean": "rm -rf dist"
   },
-  "keywords": ["orderease", "utils", "utilities"],
+  "keywords": [
+    "orderease",
+    "utils",
+    "utilities"
+  ],
   "author": "TechSign",
   "license": "MIT",
   "dependencies": {
