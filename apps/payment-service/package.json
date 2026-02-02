@@ -6,9 +6,9 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "echo 'Payment Service stub - no build needed yet'",
-    "dev": "echo 'Payment Service stub - not implemented yet'",
-    "start": "echo 'Payment Service stub - not implemented yet'"
+    "build": "node init && echo 'Payment Service stub - no build needed yet'",
+    "dev": "node init && echo 'Payment Service stub - not implemented yet'",
+    "start": "node init && echo 'Payment Service stub - not implemented yet'"
   },
   "dependencies": {
     "@orderease/shared-config": "workspace:*",
